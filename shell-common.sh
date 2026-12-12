@@ -108,6 +108,7 @@ alias gtp='git stash pop'
 
 # other aliases
 alias diff='colordiff -U3'
+alias ipa='ip -br -c a'
 alias ls='eza'
 alias neovide='neovide --fork'
 alias nv='nvim'

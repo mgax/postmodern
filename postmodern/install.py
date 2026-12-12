@@ -104,6 +104,9 @@ def install():
     install_package(brew="eza", apt=install_eza)
     install_package(brew="colordiff", apt="colordiff")
 
+    # ip (for the ipa alias)
+    install_package(brew="iproute2mac", apt=ALREADY_INSTALLED)
+
     # Shell
     install_package(brew="zsh-autosuggestions", apt="zsh-autosuggestions")
     symlink(
